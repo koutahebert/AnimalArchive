@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "427605626679",
+    "project_id": "animal-archive",
+    "storage_bucket": "animal-archive.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427605626679:android:06bcf3c0e37a2873edd4b2",
+        "android_client_info": {
+          "package_name": "com.example.animal_archive"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "427605626679-448d9d7theihht0g1ra7fodsbejomvjf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.animal_archive",
+            "certificate_hash": "0798fa270f96c86dfb11d974c9d0b277f5910529"
+          }
+        },
+        {
+          "client_id": "427605626679-bst0j8imhmkk0osibq59pa6s95vk681d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7QkW3pUN-BX3_8jeSghNgnUQ7COu0BHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "427605626679-bst0j8imhmkk0osibq59pa6s95vk681d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "427605626679-0p4aki6b8anfkbh5hij32uhajr0iea00.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.animalArchive"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
